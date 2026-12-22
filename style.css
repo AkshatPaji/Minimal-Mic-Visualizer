@@ -61,7 +61,70 @@ body {
     position: absolute;
     bottom: 10px;
     left: 10px;
-    height: 20px;
-    width: calc(100% - 20px);
+    height: auto;
+    width: fit-content;
     border: rgb(247, 247, 247) 1px solid;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.toggle-button {
+    position: relative;
+    width: 150px;
+    height: 40px;
+    border: rgb(247, 247, 247) 3px solid;
+    background-color: rgb(0, 0, 0);
+    color: rgb(247, 247, 247);
+    cursor: pointer;
+}
+
+.toggle-button:hover {
+    color: rgb(0, 0, 0);
+    background-color: rgb(247, 247, 247);
+}
+
+.bars-button {
+    position: relative;
+    width: 150px;
+    height: 40px;
+    border: rgb(247, 247, 247) 3px solid;
+    background-color: rgb(0, 0, 0);
+    color: rgb(247, 247, 247);
+    cursor: pointer;
+}
+
+.bars-button:hover {
+    color: rgb(0, 0, 0);
+    background-color: rgb(247, 247, 247);
+}
+
+.waveform-button {
+    position: relative;
+    width: 150px;
+    height: 40px;
+    border: rgb(247, 247, 247) 3px solid;
+    background-color: rgb(0, 0, 0);
+    color: rgb(247, 247, 247);
+    cursor: pointer;
+}
+
+.waveform-button:hover {
+    color: rgb(0, 0, 0);
+    background-color: rgb(247, 247, 247);
+}
+
+.visualizer-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    height: 75%;
+    background: #111;
+    border: 1px solid rgb(247, 247, 247);
+    overflow: hidden;
+    padding: 10px;
 }
